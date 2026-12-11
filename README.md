@@ -1,16 +1,36 @@
-# React + Vite
+# AR Labs
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive **3D web experience** — a single-page React app with real-time WebGL scenes, smooth motion and a modern, responsive UI.
 
-Currently, two official plugins are available:
+🔗 **Live:** https://ven0mxdark.github.io/AR-LABS/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** + **React Router** — component UI and multi-page routing
+- **Three.js** via **@react-three/fiber**, **drei** and **postprocessing** — real-time 3D scenes and effects
+- **Framer Motion** — page and element animation
+- **Tailwind CSS** — styling
+- **Vite** — dev server and build
 
-## Expanding the Oxlint configuration
+## Run it locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev        # start the dev server (http://localhost:5173)
+npm run build      # production build -> dist/
+npm run preview    # preview the production build
+```
+
+## Deployment
+
+Pushed to `main` → built and published to **GitHub Pages** automatically by the workflow in
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+---
+
+<sub>Built by <b>VEN0MXDARK</b> · 🐍 Python Architect, building AI & interactive web.</sub>
